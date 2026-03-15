@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Das Menschliche Herz</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f2f2f2;
+            color: #333;
+        }
+
+        header {
+            background-color: #e74c3c;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #c0392b;
+        }
+
+        nav a {
+            color: white;
+            padding: 15px 20px;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #a93226;
+        }
+
+        section {
+            padding: 20px;
+            max-width: 900px;
+            margin: auto;
+            background-color: white;
+            margin-top: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 2px 5px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            color: #e74c3c;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+            margin: 10px auto;
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #c0392b;
+            color: white;
+            margin-top: 20px;
+        }
+
+        .heart-rate {
+            text-align: center;
+            font-size: 24px;
+            margin-top: 10px;
+        }
+
+        button {
+            background-color: #e74c3c;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #c0392b;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Das Menschliche Herz</h1>
+        <p>Fakten, Aufbau und Funktion unseres lebenswichtigen Organs</p>
+    </header>
+
+    <nav>
+        <a href="#aufbau">Aufbau</a>
+        <a href="#funktion">Funktion</a>
+        <a href="#gesundheit">Gesundheit</a>
+    </nav>
+
+    <section id="aufbau">
+        <h2>Aufbau des Herzens</h2>
+        <p>Das Herz ist ein muskuläres Organ, das Blut durch den Körper pumpt. Es besteht aus vier Kammern: zwei Vorhöfen (Atrien) und zwei Herzkammern (Ventrikel).</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Heart_anterior_exterior_view.svg/640px-Heart_anterior_exterior_view.svg.png" alt="Anatomie des Herzens">
+    </section>
+
+    <section id="funktion">
+        <h2>Funktion des Herzens</h2>
+        <p>Das Herz sorgt für den Kreislauf von sauerstoffreichem und sauerstoffarmem Blut. Es arbeitet automatisch, gesteuert durch elektrische Impulse.</p>
+        <div class="heart-rate">
+            Herzschlag: <span id="rate">72</span> bpm
+        </div>
+        <button onclick="simulateHeartRate()">Herzschlag simulieren</button>
+    </section>
+
+    <section id="gesundheit">
+        <h2>Herzgesundheit</h2>
+        <p>Um das Herz gesund zu halten, ist regelmäßige Bewegung, eine ausgewogene Ernährung und der Verzicht auf Rauchen wichtig.</p>
+    </section>
+
+    <footer>
+        &copy; 2026 Herzinfo.de
+    </footer>
+
+    <script>
+        function simulateHeartRate() {
+            const rate = Math.floor(Math.random() * (100 - 60 + 1)) + 60;
+            document.getElementById('rate').textContent = rate;
+        }
+    </script>
+</body>
+</html>
